@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<documento id="DOC007" tipo="capitulo_libro">
+    <titulo>Diseño de repositorios XML para ingeniería informática</titulo>
+    <anio>2024</anio>
+    <autores>
+        <autor id="A08"><nombre>Ricardo Díaz</nombre><afiliacion>Universidad de Sevilla</afiliacion></autor>
+    </autores>
+    <palabrasClave>
+        <palabra>repositorios</palabra>
+        <palabra>ingeniería informática</palabra>
+        <palabra>XML</palabra>
+    </palabrasClave>
+    <resumen>Capítulo dedicado al diseño de repositorios documentales con XML.</resumen>
+    <idioma>es</idioma>
+    <capituloLibro>
+        <tituloLibro>Sistemas de Información Académica</tituloLibro>
+        <isbn>978-84-0000-001-1</isbn>
+        <editorial>Editorial Académica Global</editorial>
+        <paginas>55-74</paginas>
+    </capituloLibro>
+</documento>

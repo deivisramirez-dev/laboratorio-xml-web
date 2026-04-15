@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<documento id="DOC005" tipo="ponencia_congreso">
+    <titulo>Estrategias para publicación de repositorios XML en la nube</titulo>
+    <anio>2023</anio>
+    <autores>
+        <autor id="A06"><nombre>Sofía Mendoza</nombre><afiliacion>UNAD</afiliacion></autor>
+        <autor id="A02"><nombre>Carlos Pérez</nombre><afiliacion>Universidad del Norte</afiliacion></autor>
+    </autores>
+    <palabrasClave>
+        <palabra>despliegue</palabra>
+        <palabra>nube</palabra>
+        <palabra>XML</palabra>
+    </palabrasClave>
+    <resumen>Se discuten estrategias de despliegue para aplicaciones que consumen XML.</resumen>
+    <idioma>es</idioma>
+    <ponenciaCongreso>
+        <nombreEvento>Simposio Latinoamericano de Ingeniería de Software</nombreEvento>
+        <ciudad>Bogotá</ciudad>
+        <pais>Colombia</pais>
+        <fechaEvento>2023-11-04</fechaEvento>
+    </ponenciaCongreso>
+</documento>

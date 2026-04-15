@@ -1,0 +1,58 @@
+{% extends 'base.html' %}
+{% block title %}Consultas{% endblock %}
+{% block content %}
+<section class="card">
+    <h2>Consultas del laboratorio</h2>
+    <form method="post" class="form-grid">
+        <label for="consulta">Tipo de consulta</label>
+        <select name="consulta" id="consulta" required>
+            <option value="despues_anio">Documentos publicados después de un año</option>
+            <option value="por_autor">Documentos de un autor</option>
+            <option value="por_tipo">Cantidad de documentos por tipo</option>
+            <option value="por_palabra_clave">Documentos por palabra clave</option>
+            <option value="metadatos_tipo">Metadatos por tipo documental</option>
+            <option value="xpath_libre">Consulta XPath libre sobre la colección</option>
+        </select>
+
+        <label for="parametro">Parámetro</label>
+        <input type="text" name="parametro" id="parametro" placeholder="Ej.: 2022, Ana Torres, XML, articulo_revista, //titulo/text()">
+
+        <button type="submit">Ejecutar consulta</button>
+    </form>
+
+    <p class="hint">Para <strong>cantidad por tipo</strong> el parámetro puede dejarse vacío. Para <strong>metadatos por tipo</strong> usa uno de estos valores: <code>articulo_revista</code>, <code>ponencia_congreso</code> o <code>capitulo_libro</code>.</p>
+</section>
+
+{% if resultado is not none %}
+<section class="card">
+    <h2>{{ titulo_resultado }}</h2>
+    {% if expresion %}
+    <p><strong>XPath ejecutado:</strong> <code>{{ expresion }}</code></p>
+    {% endif %}
+
+    {% if resultado|length == 0 %}
+        <p>No se encontraron resultados.</p>
+    {% else %}
+        {% if resultado[0].__class__.__name__ == 'Documento' %}
+            <ul>
+            {% for doc in resultado %}
+                <li><strong>{{ doc.id }}</strong> — {{ doc.titulo }} ({{ doc.anio }})</li>
+            {% endfor %}
+            </ul>
+        {% elif resultado[0] is mapping %}
+            <div class="result-list">
+            {% for item in resultado %}
+                <pre>{{ item }}</pre>
+            {% endfor %}
+            </div>
+        {% else %}
+            <div class="result-list">
+            {% for item in resultado %}
+                <pre>{{ item }}</pre>
+            {% endfor %}
+            </div>
+        {% endif %}
+    {% endif %}
+</section>
+{% endif %}
+{% endblock %}

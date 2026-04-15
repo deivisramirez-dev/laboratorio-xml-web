@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<documento id="DOC002" tipo="articulo_revista">
+    <titulo>Validación de documentos con XSD en repositorios institucionales</titulo>
+    <anio>2023</anio>
+    <autores>
+        <autor id="A03"><nombre>Luisa Gómez</nombre><afiliacion>Universidad de Antioquia</afiliacion></autor>
+    </autores>
+    <palabrasClave>
+        <palabra>XSD</palabra>
+        <palabra>validación</palabra>
+        <palabra>repositorios</palabra>
+    </palabrasClave>
+    <resumen>El artículo propone una estructura de validación documental apoyada en XSD.</resumen>
+    <idioma>es</idioma>
+    <articuloRevista>
+        <nombreRevista>Journal of Structured Data</nombreRevista>
+        <volumen>8</volumen>
+        <numero>1</numero>
+        <doi>10.1000/xml-002</doi>
+    </articuloRevista>
+</documento>

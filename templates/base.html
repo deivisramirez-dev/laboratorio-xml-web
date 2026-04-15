@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Repositorio XML{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+<header>
+    <div class="container">
+        <h1>Repositorio académico XML</h1>
+        <p>Aplicación de referencia para el Laboratorio 1 de Bases de Datos Avanzadas</p>
+        <nav>
+            <a href="{{ url_for('inicio') }}">Inicio</a>
+            <a href="{{ url_for('documentos') }}">Documentos</a>
+            <a href="{{ url_for('consultas') }}">Consultas</a>
+        </nav>
+    </div>
+</header>
+<main class="container">
+    {% block content %}{% endblock %}
+</main>
+<footer>
+    <div class="container">
+        <p>UNIR · Solución de referencia docente · XML + XSD + XPath + Web</p>
+    </div>
+</footer>
+</body>
+</html>

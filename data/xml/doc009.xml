@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<documento id="DOC009" tipo="capitulo_libro">
+    <titulo>Consulta avanzada de metadatos académicos con XPath</titulo>
+    <anio>2023</anio>
+    <autores>
+        <autor id="A10"><nombre>Elena Muñoz</nombre><afiliacion>Universidad de Granada</afiliacion></autor>
+        <autor id="A05"><nombre>Jorge Salazar</nombre><afiliacion>Universidad EAFIT</afiliacion></autor>
+    </autores>
+    <palabrasClave>
+        <palabra>XPath</palabra>
+        <palabra>metadatos</palabra>
+        <palabra>recuperación de información</palabra>
+    </palabrasClave>
+    <resumen>Se estudia el uso de XPath para recuperación de metadatos académicos.</resumen>
+    <idioma>es</idioma>
+    <capituloLibro>
+        <tituloLibro>Minería y Recuperación de Información</tituloLibro>
+        <isbn>978-84-0000-003-5</isbn>
+        <editorial>TechBooks</editorial>
+        <paginas>201-225</paginas>
+    </capituloLibro>
+</documento>

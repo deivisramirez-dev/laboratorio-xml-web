@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<documento id="DOC006" tipo="ponencia_congreso">
+    <titulo>Buenas prácticas para colecciones de documentos académicos</titulo>
+    <anio>2021</anio>
+    <autores>
+        <autor id="A07"><nombre>Paula Sánchez</nombre><afiliacion>Universidad del Valle</afiliacion></autor>
+    </autores>
+    <palabrasClave>
+        <palabra>colecciones</palabra>
+        <palabra>documentos</palabra>
+        <palabra>metadatos</palabra>
+    </palabrasClave>
+    <resumen>Se exponen criterios para la organización de colecciones documentales académicas.</resumen>
+    <idioma>es</idioma>
+    <ponenciaCongreso>
+        <nombreEvento>Encuentro Colombiano de Datos y Analítica</nombreEvento>
+        <ciudad>Cali</ciudad>
+        <pais>Colombia</pais>
+        <fechaEvento>2021-06-10</fechaEvento>
+    </ponenciaCongreso>
+</documento>

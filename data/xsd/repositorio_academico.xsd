@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified">
+
+    <xs:simpleType name="tipoDocumentoType">
+        <xs:restriction base="xs:string">
+            <xs:enumeration value="articulo_revista"/>
+            <xs:enumeration value="ponencia_congreso"/>
+            <xs:enumeration value="capitulo_libro"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <xs:complexType name="autorType">
+        <xs:sequence>
+            <xs:element name="nombre" type="xs:string"/>
+            <xs:element name="afiliacion" type="xs:string"/>
+        </xs:sequence>
+        <xs:attribute name="id" type="xs:string" use="required"/>
+    </xs:complexType>
+
+    <xs:complexType name="autoresType">
+        <xs:sequence>
+            <xs:element name="autor" type="autorType" maxOccurs="unbounded"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <xs:complexType name="palabrasClaveType">
+        <xs:sequence>
+            <xs:element name="palabra" type="xs:string" maxOccurs="unbounded"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <xs:complexType name="articuloRevistaType">
+        <xs:sequence>
+            <xs:element name="nombreRevista" type="xs:string"/>
+            <xs:element name="volumen" type="xs:string"/>
+            <xs:element name="numero" type="xs:string"/>
+            <xs:element name="doi" type="xs:string"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <xs:complexType name="ponenciaCongresoType">
+        <xs:sequence>
+            <xs:element name="nombreEvento" type="xs:string"/>
+            <xs:element name="ciudad" type="xs:string"/>
+            <xs:element name="pais" type="xs:string"/>
+            <xs:element name="fechaEvento" type="xs:date"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <xs:complexType name="capituloLibroType">
+        <xs:sequence>
+            <xs:element name="tituloLibro" type="xs:string"/>
+            <xs:element name="isbn" type="xs:string"/>
+            <xs:element name="editorial" type="xs:string"/>
+            <xs:element name="paginas" type="xs:string"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <xs:element name="documento">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="titulo" type="xs:string"/>
+                <xs:element name="anio" type="xs:gYear"/>
+                <xs:element name="autores" type="autoresType"/>
+                <xs:element name="palabrasClave" type="palabrasClaveType"/>
+                <xs:element name="resumen" type="xs:string"/>
+                <xs:element name="idioma" type="xs:string"/>
+                <xs:choice>
+                    <xs:element name="articuloRevista" type="articuloRevistaType"/>
+                    <xs:element name="ponenciaCongreso" type="ponenciaCongresoType"/>
+                    <xs:element name="capituloLibro" type="capituloLibroType"/>
+                </xs:choice>
+            </xs:sequence>
+            <xs:attribute name="id" type="xs:string" use="required"/>
+            <xs:attribute name="tipo" type="tipoDocumentoType" use="required"/>
+        </xs:complexType>
+    </xs:element>
+</xs:schema>

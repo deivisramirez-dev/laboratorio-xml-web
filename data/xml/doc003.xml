@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<documento id="DOC003" tipo="articulo_revista">
+    <titulo>Modelado semiestructurado en sistemas documentales universitarios</titulo>
+    <anio>2022</anio>
+    <autores>
+        <autor id="A04"><nombre>María Rodríguez</nombre><afiliacion>Universidad Nacional</afiliacion></autor>
+        <autor id="A01"><nombre>Ana Torres</nombre><afiliacion>UNIR</afiliacion></autor>
+    </autores>
+    <palabrasClave>
+        <palabra>modelado</palabra>
+        <palabra>XML</palabra>
+        <palabra>repositorios digitales</palabra>
+    </palabrasClave>
+    <resumen>Se presenta una propuesta de modelado semiestructurado para repositorios académicos.</resumen>
+    <idioma>es</idioma>
+    <articuloRevista>
+        <nombreRevista>Datos y Conocimiento</nombreRevista>
+        <volumen>5</volumen>
+        <numero>4</numero>
+        <doi>10.1000/xml-003</doi>
+    </articuloRevista>
+</documento>

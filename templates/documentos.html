@@ -1,0 +1,31 @@
+{% extends 'base.html' %}
+{% block title %}Documentos{% endblock %}
+{% block content %}
+<section class="card">
+    <h2>Listado de documentos</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Título</th>
+                <th>Tipo</th>
+                <th>Año</th>
+                <th>Idioma</th>
+                <th>Acción</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for doc in documentos %}
+            <tr>
+                <td>{{ doc.id }}</td>
+                <td>{{ doc.titulo }}</td>
+                <td>{{ tipos_documento.get(doc.tipo, doc.tipo) }}</td>
+                <td>{{ doc.anio }}</td>
+                <td>{{ doc.idioma }}</td>
+                <td><a href="{{ url_for('detalle_documento', doc_id=doc.id) }}">Ver detalle</a></td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</section>
+{% endblock %}

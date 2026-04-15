@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<documento id="DOC001" tipo="articulo_revista">
+    <titulo>Uso de XML para intercambio de datos académicos</titulo>
+    <anio>2024</anio>
+    <autores>
+        <autor id="A01"><nombre>Ana Torres</nombre><afiliacion>UNIR</afiliacion></autor>
+        <autor id="A02"><nombre>Carlos Pérez</nombre><afiliacion>Universidad del Norte</afiliacion></autor>
+    </autores>
+    <palabrasClave>
+        <palabra>XML</palabra>
+        <palabra>interoperabilidad</palabra>
+        <palabra>educación superior</palabra>
+    </palabrasClave>
+    <resumen>Se analiza el uso de XML como formato de intercambio de información académica.</resumen>
+    <idioma>es</idioma>
+    <articuloRevista>
+        <nombreRevista>Revista Iberoamericana de Informática</nombreRevista>
+        <volumen>12</volumen>
+        <numero>2</numero>
+        <doi>10.1000/xml-001</doi>
+    </articuloRevista>
+</documento>

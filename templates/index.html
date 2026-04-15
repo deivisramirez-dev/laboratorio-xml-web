@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+{% block title %}Inicio{% endblock %}
+{% block content %}
+<section class="card">
+    <h2>Resumen del repositorio</h2>
+    <ul>
+        <li><strong>Total de documentos:</strong> {{ resumen.total_documentos }}</li>
+        <li><strong>Total de autores únicos:</strong> {{ resumen.total_autores }}</li>
+    </ul>
+    <h3>Documentos por tipo</h3>
+    <ul>
+        {% for tipo, cantidad in resumen.tipos.items() %}
+        <li>{{ tipos_documento.get(tipo, tipo) }}: {{ cantidad }}</li>
+        {% endfor %}
+    </ul>
+</section>
+
+<section class="grid-2">
+    <article class="card">
+        <h2>¿Qué valida esta aplicación?</h2>
+        <p>Esta solución permite demostrar que los documentos XML del caso de estudio están bien estructurados, se validan con XSD y pueden consultarse mediante expresiones XPath integradas en una aplicación web.</p>
+    </article>
+    <article class="card">
+        <h2>¿Cómo usarla?</h2>
+        <ol>
+            <li>Revisa el listado de documentos.</li>
+            <li>Abre uno de los registros para validar el detalle.</li>
+            <li>Ejecuta las consultas predefinidas o una consulta XPath libre.</li>
+        </ol>
+    </article>
+</section>
+{% endblock %}

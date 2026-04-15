@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<documento id="DOC004" tipo="ponencia_congreso">
+    <titulo>Consulta de documentos XML mediante XPath en entornos web</titulo>
+    <anio>2024</anio>
+    <autores>
+        <autor id="A05"><nombre>Jorge Salazar</nombre><afiliacion>Universidad EAFIT</afiliacion></autor>
+    </autores>
+    <palabrasClave>
+        <palabra>XPath</palabra>
+        <palabra>consultas</palabra>
+        <palabra>web</palabra>
+    </palabrasClave>
+    <resumen>Trabajo presentado sobre consulta de colecciones XML en aplicaciones web.</resumen>
+    <idioma>es</idioma>
+    <ponenciaCongreso>
+        <nombreEvento>Congreso Internacional de Bases de Datos</nombreEvento>
+        <ciudad>Medellín</ciudad>
+        <pais>Colombia</pais>
+        <fechaEvento>2024-09-18</fechaEvento>
+    </ponenciaCongreso>
+</documento>

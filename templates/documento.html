@@ -1,0 +1,33 @@
+{% extends 'base.html' %}
+{% block title %}Detalle del documento{% endblock %}
+{% block content %}
+<section class="card">
+    <h2>{{ documento.titulo }}</h2>
+    <p><strong>ID:</strong> {{ documento.id }}</p>
+    <p><strong>Tipo:</strong> {{ tipos_documento.get(documento.tipo, documento.tipo) }}</p>
+    <p><strong>Año:</strong> {{ documento.anio }}</p>
+    <p><strong>Idioma:</strong> {{ documento.idioma }}</p>
+    <p><strong>Resumen:</strong> {{ documento.resumen }}</p>
+
+    <h3>Autores</h3>
+    <ul>
+        {% for autor in documento.autores %}
+        <li>{{ autor.nombre }} — {{ autor.afiliacion }}</li>
+        {% endfor %}
+    </ul>
+
+    <h3>Palabras clave</h3>
+    <ul>
+        {% for palabra in documento.palabras_clave %}
+        <li>{{ palabra }}</li>
+        {% endfor %}
+    </ul>
+
+    <h3>Metadatos específicos</h3>
+    <ul>
+        {% for clave, valor in documento.detalle.items() %}
+        <li><strong>{{ clave.replace('_', ' ').title() }}:</strong> {{ valor }}</li>
+        {% endfor %}
+    </ul>
+</section>
+{% endblock %}

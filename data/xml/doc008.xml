@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<documento id="DOC008" tipo="capitulo_libro">
+    <titulo>Integración de XSD en flujos de aseguramiento de calidad</titulo>
+    <anio>2022</anio>
+    <autores>
+        <autor id="A03"><nombre>Luisa Gómez</nombre><afiliacion>Universidad de Antioquia</afiliacion></autor>
+        <autor id="A09"><nombre>Fernando López</nombre><afiliacion>Universidad de Córdoba</afiliacion></autor>
+    </autores>
+    <palabrasClave>
+        <palabra>XSD</palabra>
+        <palabra>calidad</palabra>
+        <palabra>validación</palabra>
+    </palabrasClave>
+    <resumen>Se describen prácticas para integrar XSD en procesos de calidad de datos.</resumen>
+    <idioma>es</idioma>
+    <capituloLibro>
+        <tituloLibro>Calidad de Datos y Gobernanza</tituloLibro>
+        <isbn>978-84-0000-002-8</isbn>
+        <editorial>Editorial Universitaria</editorial>
+        <paginas>101-126</paginas>
+    </capituloLibro>
+</documento>
